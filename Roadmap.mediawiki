@@ -1,5 +1,5 @@
 
-## Unit tests
+# Unit tests
 
 * Make sure the current unit tests have a process to support feedback
     * Create a repository for cql-tests in cqframework (@Bryn) - done!
@@ -13,19 +13,19 @@
 * Support for ELM directly in the test case?
 * Provide a mechanism for posting test results
 
-## Library tests
+# Library tests
 
 * Pin down test case format
 * Create a library of "library tests" alongside the "unit tests" in the current spec
 * Get the Java and JavaScript engines to use "library tests" directly
 
-## Measure tests
+# Measure tests
 
 * Use QM IG measure format
 * Create a library of "measure tests" where?
 * Get the "clinical-reasoning" and "ncqa" engines to use "measure tests" directly
 
-## Capability statements
+# Capability statements
 
 * Add capability statement to the Using CQL With FHIR?
 * Get the Java and JavaScript engines to adverties their capability statements
