@@ -1,3 +1,5 @@
+This page documents current state of the Java Engine with respect to the published test scripts for both FHIRPath and the CQL specifications. This inventory was made based on testing status of the 3.7.0-SNAPSHOT.
+
 # Test Groups
 
 CQL Test Publication Source: https://github.com/HL7/cql/blob/v1.5.2/tests/cql/
