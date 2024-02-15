@@ -75,17 +75,6 @@ Status on 3.7.0-SNAPSHOT build:
     "cql/CqlComparisonOperatorsTest/Less Or Equal/LessOrEqualM1CM10",
     "cql/CqlComparisonOperatorsTest/Not Equal/QuantityNotEqCM1M01",
 
-## CqlComparisonOperatorsTestsFailing.xml
-
-Publication Source: None
-Java Engine Tests: https://github.com/cqframework/clinical_quality_language/blob/master/Src/java/engine-fhir/src/test/resources/org/hl7/fhirpath/cql/CqlComparisonOperatorsTestsFailing.xml
-
-Status on 3.7.0-SNAPSHOT build:
-
-These are tests that have been pulled out:
-
-### Skipped Tests:
-
 ## CqlConditionalOperatorsTest.xml
 
 Publication Source: https://github.com/HL7/cql/blob/v1.5.2/tests/cql/CqlConditionalOperatorsTest.xml
