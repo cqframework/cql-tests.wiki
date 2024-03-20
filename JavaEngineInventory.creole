@@ -135,6 +135,11 @@ Status on 3.7.0-SNAPSHOT build:
 
 ### Skipped Tests:
 
+    "cql/CqlIntervalOperatorsTest/Intersect/TestIntersectNull",
+    "cql/CqlIntervalOperatorsTest/Intersect/TestIntersectNull1",
+    "cql/CqlIntervalOperatorsTest/Intersect/TestIntersectNull2",
+    "cql/CqlIntervalOperatorsTest/Intersect/TestIntersectNull3",
+    "cql/CqlIntervalOperatorsTest/Intersect/TestIntersectNull4",
     "cql/CqlIntervalOperatorsTest/Expand/ExpandIntervalPer2",
     "cql/CqlIntervalOperatorsTest/Expand/ExpandPer0D1",
     "cql/CqlIntervalOperatorsTest/Expand/ExpandPer1",
@@ -152,23 +157,15 @@ Status on 3.7.0-SNAPSHOT build:
 
 ### Skipped Tests:
 
-## CqlLogicalOperatorsTest.xml
-
-Publication Source: https://github.com/HL7/cql/blob/v1.5.2/tests/cql/CqlLogicalOperatorsTest.xml
-Java Engine Tests: https://github.com/cqframework/clinical_quality_language/blob/master/Src/java/engine-fhir/src/test/resources/org/hl7/fhirpath/cql/CqlLogicalOperatorsTest.xml
-
-Status on 3.7.0-SNAPSHOT build:
-
-* No Changes
-
-### Skipped Tests:
-
+    "cql/CqlListOperatorsTest/Contains/ContainsABNullHasNull",
     "cql/CqlListOperatorsTest/Distinct/DistinctANullANull",
     "cql/CqlListOperatorsTest/Distinct/DistinctNullNullNull",
     "cql/CqlListOperatorsTest/Equivalent/Equivalent123AndABC",
     "cql/CqlListOperatorsTest/Equivalent/Equivalent123AndString123",
     "cql/CqlListOperatorsTest/Equivalent/EquivalentABCAnd123",
     "cql/CqlListOperatorsTest/Flatten/FlattenListNullAndNull",
+    "cql/CqlListOperatorsTest/In/InNullAnd1Null",
+    "cql/CqlListOperatorsTest/In/InNullEmpty",
     "cql/CqlListOperatorsTest/IncludedIn/IncludedInNullRight",
     "cql/CqlListOperatorsTest/Includes/IncludesNullLeft",
     "cql/CqlListOperatorsTest/Includes/IncludesNullRight",
@@ -183,6 +180,19 @@ Status on 3.7.0-SNAPSHOT build:
     "cql/CqlListOperatorsTest/ProperlyIncludedIn/ProperlyIncludedInNulRight",
     "cql/CqlListOperatorsTest/ProperlyIncludes/ProperlyIncludesNullLeft",
     "cql/CqlListOperatorsTest/Union/UnionListNullAndListNull",
+
+## CqlLogicalOperatorsTest.xml
+
+Publication Source: https://github.com/HL7/cql/blob/v1.5.2/tests/cql/CqlLogicalOperatorsTest.xml
+Java Engine Tests: https://github.com/cqframework/clinical_quality_language/blob/master/Src/java/engine-fhir/src/test/resources/org/hl7/fhirpath/cql/CqlLogicalOperatorsTest.xml
+
+Status on 3.7.0-SNAPSHOT build:
+
+* No Changes
+
+### Skipped Tests:
+
+    None
 
 ## CqlNullologicalOperatorsTest.xml
 
@@ -225,7 +235,9 @@ Status on 3.7.0-SNAPSHOT build:
     "cql/CqlTypeOperatorsTest/As/CastAsQuantity",
     "cql/CqlTypeOperatorsTest/Convert/StringToDateTimeMalformed",
     "cql/CqlTypeOperatorsTest/Convert/StringToIntegerError",
+    "cql/CqlTypeOperatorsTest/ToDateTime/ToDateTimeDate",
     "cql/CqlTypeOperatorsTest/ToDateTime/ToDateTimeMalformed",
+    "cql/CqlTypeOperatorsTest/ToDateTime/ToDateTimeTimeUnspecified",
     "cql/CqlTypeOperatorsTest/ToTime/ToTime2",
     "cql/CqlTypeOperatorsTest/ToTime/ToTime3",
     "cql/CqlTypeOperatorsTest/ToTime/ToTime4",
